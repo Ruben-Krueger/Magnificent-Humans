@@ -8,9 +8,9 @@ export async function GET(context: APIContext) {
   );
 
   return rss({
-    title: 'Self Esteem',
+    title: 'Magnificent Humans',
     description: 'A magazine on attention, motivation, and the inner life.',
-    site: context.site ?? 'https://example.com',
+    site: context.site ?? "",
     items: posts.map((post) => ({
       title: post.data.title,
       pubDate: post.data.date,
